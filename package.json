@@ -1,0 +1,81 @@
+{
+  "name": "baileys-rest",
+  "version": "0.1.0",
+  "description": "Lightweight MIT REST API for WhatsApp via Baileys. The free Evolution API alternative.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "bin": {
+    "baileys-rest": "./dist/cli.js"
+  },
+  "keywords": [
+    "baileys",
+    "whatsapp",
+    "rest-api",
+    "whatsapp-api",
+    "evolution-api-alternative",
+    "whatsapp-bot",
+    "mit",
+    "nodejs",
+    "typescript",
+    "self-hosted",
+    "free",
+    "open-source"
+  ],
+  "author": "Kobus Wentzel <kobie@pop.co.za>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kobie3717/baileys-rest"
+  },
+  "bugs": {
+    "url": "https://github.com/kobie3717/baileys-rest/issues"
+  },
+  "homepage": "https://github.com/kobie3717/baileys-rest#readme",
+  "peerDependencies": {
+    "@whiskeysockets/baileys": ">=6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "baileys-antiban": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "pino": "^8.16.2",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.39",
+    "@types/qrcode": "^1.5.6",
+    "@types/supertest": "^6.0.3",
+    "supertest": "^6.3.4",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  }
+}

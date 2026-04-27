@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  baileys-rest:
+    image: node:20-alpine
+    working_dir: /app
+    command: npx baileys-rest --port 3000 --auth-dir /data --api-key ${WA_API_KEY}
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./auth:/data
+    environment:
+      - WA_API_KEY=${WA_API_KEY}
+      - LOG_LEVEL=info
+    restart: unless-stopped
