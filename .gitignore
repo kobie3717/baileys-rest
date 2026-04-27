@@ -7,3 +7,4 @@ test-auth/
 .DS_Store
 coverage/
 *.tsbuildinfo
+.github/workflows/release.yml
